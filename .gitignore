@@ -1,0 +1,11 @@
+# VM artifacts and captures — never commit these
+vms/
+*.vdi
+*.vbox
+*.vbox-prev
+*.pcap
+*.log
+/var/log/
+# OS cruft
+.DS_Store
+Thumbs.db
